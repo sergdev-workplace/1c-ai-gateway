@@ -1,0 +1,25 @@
+[project]
+name = "onec-ai-gateway"
+version = "0.1.0"
+description = "Portfolio demos for 1C order intake and MCP"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.143,<1",
+  "httpx>=0.28,<1",
+  "mcp>=2.2,<3",
+  "pydantic>=2.13,<3",
+  "uvicorn>=0.54,<1",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10", "ruff>=0.15,<1"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,207 @@
+[
+  {
+    "text": "2 CBL-325",
+    "items": {
+      "CBL-325": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "3 кабель ВВГ 3х2,5",
+    "items": {
+      "CBL-325": 3
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "ВВГ 3х1.5 — 11 шт.",
+    "items": {
+      "CBL-315": 11
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "ВВГ 3x4 - 7",
+    "items": {
+      "CBL-340": 7
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "автомат C16 4",
+    "items": {
+      "BRK-16": 4
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "Нужно 10 выключатель C25",
+    "items": {
+      "BRK-25": 10
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "4 шт. автомат C32",
+    "items": {
+      "BRK-32": 4
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "Добавьте 2 белая розетка",
+    "items": {
+      "SCK-W": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "черная розетка × 3",
+    "items": {
+      "SCK-B": 3
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "двойная розетка 8 шт.",
+    "items": {
+      "SCK-D": 8
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "Пожалуйста отгрузите 4 белый выключатель",
+    "items": {
+      "SWT-W": 4
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "2 чёрный выключатель",
+    "items": {
+      "SWT-B": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "3 лампа 9 вт и 2 лампа 12 вт",
+    "items": {
+      "LED-9": 3,
+      "LED-12": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "лампа 15 вт 25",
+    "items": {
+      "LED-15": 25
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "1 коробка 80 мм; 2 коробка 100 мм",
+    "items": {
+      "BOX-80": 1,
+      "BOX-100": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "1 дин рейка 10 см\n5 дин рейка 20 см",
+    "items": {
+      "DIN-10": 1,
+      "DIN-20": 5
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "клемма 2 контакта — 10; клемма 3 контакта — 11",
+    "items": {
+      "TRM-2": 10,
+      "TRM-3": 11
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "7 чёрная изолента, 2 белая изолента",
+    "items": {
+      "TAP-B": 7,
+      "TAP-W": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "гофротруба 16 мм 6",
+    "items": {
+      "TUB-16": 6
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "6 гофра 20 мм",
+    "items": {
+      "TUB-20": 6
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "2 TRM-2; 5 клемма 2 контакта",
+    "items": {
+      "TRM-2": 7
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "1 cbl-325; 1 Кабель ВВГ 3×2.5",
+    "items": {
+      "CBL-325": 2
+    },
+    "unresolved": 0
+  },
+  {
+    "text": "2 розетка",
+    "items": {},
+    "unresolved": 1
+  },
+  {
+    "text": "4 неизвестный кабель; 3 LED-9",
+    "items": {
+      "LED-9": 3
+    },
+    "unresolved": 1
+  },
+  {
+    "text": "автомат C16",
+    "items": {},
+    "unresolved": 1
+  },
+  {
+    "text": "1 XXX-999",
+    "items": {},
+    "unresolved": 1
+  },
+  {
+    "text": "0 BRK-16; 3 SWT-B",
+    "items": {
+      "SWT-B": 3
+    },
+    "unresolved": 1
+  },
+  {
+    "text": "-1 BRK-16",
+    "items": {},
+    "unresolved": 1
+  },
+  {
+    "text": "2 автомат; 2 неизвестная муфта",
+    "items": {},
+    "unresolved": 2
+  },
+  {
+    "text": "2 SCK-W\nдоставка завтра",
+    "items": {
+      "SCK-W": 2
+    },
+    "unresolved": 1
+  }
+]

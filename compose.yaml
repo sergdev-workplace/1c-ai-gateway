@@ -1,0 +1,49 @@
+services:
+  emulator:
+    build: .
+    command: [.venv/bin/uvicorn, "onec_demo.emulator:app", --host, "0.0.0.0", --port, "8001"]
+    environment:
+      DEMO_DB: /data/orders.sqlite3
+    ports:
+      - "127.0.0.1:8001:8001"
+    volumes:
+      - orders:/data
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/v1/catalog', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+  gateway:
+    build: .
+    command: [.venv/bin/uvicorn, "onec_demo.gateway:app", --host, "0.0.0.0", --port, "8000"]
+    environment:
+      ONEC_BASE_URL: http://emulator:8001/v1
+      EXTRACTOR: ${EXTRACTOR:-rules}
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      emulator:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v1/catalog', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: [llm]
+    volumes:
+      - models:/root/.ollama
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+volumes:
+  orders:
+  models:

@@ -1,0 +1,248 @@
+{
+  "customers": [
+    {
+      "code": "DEMO-1",
+      "name": "Демо-клиент «Вектор»"
+    },
+    {
+      "code": "DEMO-2",
+      "name": "Демо-клиент «Горизонт»"
+    },
+    {
+      "code": "DEMO-3",
+      "name": "Демо-клиент «Маяк»"
+    },
+    {
+      "code": "DEMO-4",
+      "name": "Демо-клиент «Орбита»"
+    },
+    {
+      "code": "DEMO-5",
+      "name": "Демо-клиент «Спектр»"
+    }
+  ],
+  "products": [
+    {
+      "sku": "CBL-325",
+      "name": "Кабель ВВГ 3×2.5",
+      "aliases": [
+        "ВВГ 3х2.5",
+        "кабель ВВГ 3х2.5"
+      ],
+      "price_minor": 12900,
+      "available": 120
+    },
+    {
+      "sku": "CBL-315",
+      "name": "Кабель ВВГ 3×1.5",
+      "aliases": [
+        "ВВГ 3х1.5",
+        "кабель ВВГ 3х1.5"
+      ],
+      "price_minor": 9700,
+      "available": 105
+    },
+    {
+      "sku": "CBL-340",
+      "name": "Кабель ВВГ 3×4",
+      "aliases": [
+        "ВВГ 3х4"
+      ],
+      "price_minor": 18900,
+      "available": 60
+    },
+    {
+      "sku": "BRK-16",
+      "name": "Автоматический выключатель C16",
+      "aliases": [
+        "автомат C16",
+        "выключатель C16"
+      ],
+      "price_minor": 64800,
+      "available": 40
+    },
+    {
+      "sku": "BRK-25",
+      "name": "Автоматический выключатель C25",
+      "aliases": [
+        "автомат C25",
+        "выключатель C25"
+      ],
+      "price_minor": 73300,
+      "available": 28
+    },
+    {
+      "sku": "BRK-32",
+      "name": "Автоматический выключатель C32",
+      "aliases": [
+        "автомат C32",
+        "выключатель C32"
+      ],
+      "price_minor": 80500,
+      "available": 20
+    },
+    {
+      "sku": "SCK-W",
+      "name": "Розетка белая",
+      "aliases": [
+        "белая розетка"
+      ],
+      "price_minor": 24900,
+      "available": 74
+    },
+    {
+      "sku": "SCK-B",
+      "name": "Розетка чёрная",
+      "aliases": [
+        "черная розетка"
+      ],
+      "price_minor": 27900,
+      "available": 31
+    },
+    {
+      "sku": "SCK-D",
+      "name": "Розетка двойная",
+      "aliases": [
+        "двойная розетка"
+      ],
+      "price_minor": 37900,
+      "available": 19
+    },
+    {
+      "sku": "SWT-W",
+      "name": "Выключатель белый",
+      "aliases": [
+        "белый выключатель"
+      ],
+      "price_minor": 23900,
+      "available": 42
+    },
+    {
+      "sku": "SWT-B",
+      "name": "Выключатель чёрный",
+      "aliases": [
+        "черный выключатель"
+      ],
+      "price_minor": 26900,
+      "available": 16
+    },
+    {
+      "sku": "LED-9",
+      "name": "Лампа LED 9 Вт",
+      "aliases": [
+        "лампа 9 вт",
+        "светодиодная лампа 9 вт"
+      ],
+      "price_minor": 9900,
+      "available": 220
+    },
+    {
+      "sku": "LED-12",
+      "name": "Лампа LED 12 Вт",
+      "aliases": [
+        "лампа 12 вт"
+      ],
+      "price_minor": 12900,
+      "available": 180
+    },
+    {
+      "sku": "LED-15",
+      "name": "Лампа LED 15 Вт",
+      "aliases": [
+        "лампа 15 вт"
+      ],
+      "price_minor": 16900,
+      "available": 90
+    },
+    {
+      "sku": "BOX-80",
+      "name": "Распределительная коробка 80 мм",
+      "aliases": [
+        "коробка 80 мм"
+      ],
+      "price_minor": 17800,
+      "available": 55
+    },
+    {
+      "sku": "BOX-100",
+      "name": "Распределительная коробка 100 мм",
+      "aliases": [
+        "коробка 100 мм"
+      ],
+      "price_minor": 21400,
+      "available": 34
+    },
+    {
+      "sku": "DIN-10",
+      "name": "DIN-рейка 10 см",
+      "aliases": [
+        "дин рейка 10 см"
+      ],
+      "price_minor": 6800,
+      "available": 110
+    },
+    {
+      "sku": "DIN-20",
+      "name": "DIN-рейка 20 см",
+      "aliases": [
+        "дин рейка 20 см"
+      ],
+      "price_minor": 10300,
+      "available": 64
+    },
+    {
+      "sku": "TRM-2",
+      "name": "Клемма на 2 провода",
+      "aliases": [
+        "клемма 2 контакта"
+      ],
+      "price_minor": 4400,
+      "available": 300
+    },
+    {
+      "sku": "TRM-3",
+      "name": "Клемма на 3 провода",
+      "aliases": [
+        "клемма 3 контакта"
+      ],
+      "price_minor": 5700,
+      "available": 240
+    },
+    {
+      "sku": "TAP-B",
+      "name": "Изолента чёрная",
+      "aliases": [
+        "черная изолента"
+      ],
+      "price_minor": 6900,
+      "available": 92
+    },
+    {
+      "sku": "TAP-W",
+      "name": "Изолента белая",
+      "aliases": [
+        "белая изолента"
+      ],
+      "price_minor": 6900,
+      "available": 0
+    },
+    {
+      "sku": "TUB-16",
+      "name": "Гофра 16 мм",
+      "aliases": [
+        "гофротруба 16 мм"
+      ],
+      "price_minor": 3800,
+      "available": 140
+    },
+    {
+      "sku": "TUB-20",
+      "name": "Гофра 20 мм",
+      "aliases": [
+        "гофротруба 20 мм"
+      ],
+      "price_minor": 4900,
+      "available": 102
+    }
+  ]
+}

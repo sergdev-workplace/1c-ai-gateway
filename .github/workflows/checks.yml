@@ -1,0 +1,74 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_ollama:
+        description: Run the live Qwen integration check
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9 # v7
+        with:
+          version: "0.12.21"
+      - run: uv sync --locked
+      - run: uv run --locked ruff check .
+      - run: uv run --locked ruff format --check .
+      - run: uv run --locked python -m pytest -q
+      - run: uv run --locked python -m eval.run --strict
+      - run: uv run --locked python -m docs.export_openapi --check
+      - name: Smoke test Docker Compose
+        if: runner.os == 'Linux'
+        run: |
+          trap 'docker compose logs; docker compose down -v' EXIT
+          docker compose up --build --wait --wait-timeout 50
+          uv run --locked python -m examples.smoke
+      - name: Smoke test Ollama and Qwen
+        if: runner.os == 'Linux' && inputs.verify_ollama
+        env:
+          EXTRACTOR: ollama
+        run: |
+          trap 'docker compose --profile llm logs; docker compose --profile llm down -v' EXIT
+          docker compose --profile llm up --build --wait --wait-timeout 75
+          docker compose exec -T ollama ollama pull qwen2.5:3b
+          uv run --locked python -m examples.ollama_smoke
+
+  bsl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Analyze BSL
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.7 --repo 1c-syntax/bsl-language-server \
+            --pattern bsl-language-server-1.0.7-exec.jar --output bsl.jar
+          echo '9f62765edd344d66456da24c906eaf623a03c56e90e5aafee466200100909f64  bsl.jar' | sha256sum --check
+          mkdir -p .bsl-report
+          java -Xmx1g -jar bsl.jar --analyze --srcDir 1c --outputDir .bsl-report --reporter json
+          python -c 'import json, pathlib; files = json.loads(pathlib.Path(".bsl-report/bsl-json.json").read_text())["fileinfos"]; assert files, "No BSL analyzed"; issues = [d for f in files for d in f["diagnostics"] if d["severity"] in {"Error", "Warning"}]; assert not issues, issues'
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: bsl-diagnostics
+          path: .bsl-report/bsl-json.json
