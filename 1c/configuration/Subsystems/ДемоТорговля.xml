@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.10" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:app="http://v8.1c.ru/8.2/managed-application/core">
+	<Subsystem uuid="b49bbfa7-b37a-5cdd-af74-8b5830ffca6e">
+		<Properties>
+			<Name>ДемоТорговля</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Демо-торговля</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment />
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<IncludeInCommandInterface>true</IncludeInCommandInterface>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Контрагенты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Номенклатура</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Склады</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаказКлиента</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеТоваров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РезервированиеТоваров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтгрузкаТоваров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлановаяПоставка</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects />
+	</Subsystem>
+</MetaDataObject>

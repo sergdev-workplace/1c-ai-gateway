@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" version="2.10" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:app="http://v8.1c.ru/8.2/managed-application/core">
+	<AccumulationRegister uuid="8ce159bb-c38c-54bd-a83c-6c6a6aa567df">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ОбеспечениеЗаказов" category="Record">
+				<xr:TypeId>b6c7e883-0dda-5a2a-b92c-8bba86737d24</xr:TypeId>
+				<xr:ValueId>2f261a81-9be1-5c27-939c-304cb74ba5fa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ОбеспечениеЗаказов" category="Manager">
+				<xr:TypeId>88e0d4e4-fb43-56ab-aa09-2c85bf9a30cf</xr:TypeId>
+				<xr:ValueId>ea4bc67c-6827-5bcc-9c1d-5f18df7991e3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ОбеспечениеЗаказов" category="Selection">
+				<xr:TypeId>c3074b7c-b7ff-5cae-b3dc-4bb9bf860c1e</xr:TypeId>
+				<xr:ValueId>8a6308fd-dfd9-58e4-97d4-1a03616db955</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ОбеспечениеЗаказов" category="List">
+				<xr:TypeId>0575cf41-8e64-50c7-9fad-c1f2af5e88b9</xr:TypeId>
+				<xr:ValueId>07a8ffc6-c431-598b-afd6-397aeaf17c8c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ОбеспечениеЗаказов" category="RecordSet">
+				<xr:TypeId>9662c4f1-a6f3-5419-9f5b-5c5166d35d8c</xr:TypeId>
+				<xr:ValueId>636c9c2e-74d0-5411-852e-5b4d43bdc295</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ОбеспечениеЗаказов" category="RecordKey">
+				<xr:TypeId>424e5ce8-ede3-5fa1-b1f4-5293a17c16f0</xr:TypeId>
+				<xr:ValueId>a41b4ad6-9288-597a-9704-5393c21d9d84</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ОбеспечениеЗаказов</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обеспечение заказов</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment />
+			<UseStandardCommands>true</UseStandardCommands>
+			<RegisterType>Balance</RegisterType>
+			<DataLockControlMode>Managed</DataLockControlMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="35837177-b32b-5e6c-a2f0-23b880d77234">
+				<Properties>
+					<Name>Резерв</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>14</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="28ca0c31-d8a9-5ddb-af40-b1f52f5a18d7">
+				<Properties>
+					<Name>Отгружено</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>14</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="45aa9490-2677-5dd9-b92f-9db74eb8e1f3">
+				<Properties>
+					<Name>Склад</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="13aaaa63-9918-538c-8553-700d888d7d9b">
+				<Properties>
+					<Name>Номенклатура</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="eb07fb17-c198-5f0d-a0ea-f2969454b8f5">
+				<Properties>
+					<Name>Заказ</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+					</Type>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" version="2.10" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:app="http://v8.1c.ru/8.2/managed-application/core">
+	<AccumulationRegister uuid="32d47e63-8cc9-524e-898a-78f8a7add82c">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ЗапасыНаСкладах" category="Record">
+				<xr:TypeId>8db9033b-35fc-5c60-a345-9d01ae024391</xr:TypeId>
+				<xr:ValueId>de6c144d-fe5f-53dd-88e8-a115be1af458</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ЗапасыНаСкладах" category="Manager">
+				<xr:TypeId>7bc37606-f360-5322-a7a2-a9990345c8c7</xr:TypeId>
+				<xr:ValueId>cce4f1d8-762e-50bb-bc99-25df7e3e08fb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ЗапасыНаСкладах" category="Selection">
+				<xr:TypeId>78041bb4-f2d3-5b0c-8b06-8d89822640a1</xr:TypeId>
+				<xr:ValueId>c4a0b0de-0b6f-5a38-b866-0f7e8f8c1e49</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ЗапасыНаСкладах" category="List">
+				<xr:TypeId>291e1e8e-b447-5abd-95ac-8fc4951de36a</xr:TypeId>
+				<xr:ValueId>6e1da2e6-601d-5d61-bd6d-467478249f21</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ЗапасыНаСкладах" category="RecordSet">
+				<xr:TypeId>04050645-d158-5c3d-af26-fb2dad36f456</xr:TypeId>
+				<xr:ValueId>be454acd-d906-500e-a615-d620b832ad2e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ЗапасыНаСкладах" category="RecordKey">
+				<xr:TypeId>d8566b62-31a9-53c0-853d-41b9addefe37</xr:TypeId>
+				<xr:ValueId>98803d4c-06ff-59c7-ae15-2be403568b10</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ЗапасыНаСкладах</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запасы на складах</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment />
+			<UseStandardCommands>true</UseStandardCommands>
+			<RegisterType>Balance</RegisterType>
+			<DataLockControlMode>Managed</DataLockControlMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="6181b652-785c-5630-a463-fcbfbc01c60e">
+				<Properties>
+					<Name>Количество</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>14</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="80dce814-de72-5385-9763-d28a10936347">
+				<Properties>
+					<Name>Склад</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="59de1237-d21e-5e7e-a022-805ad1082d63">
+				<Properties>
+					<Name>Номенклатура</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

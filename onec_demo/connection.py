@@ -6,6 +6,7 @@ from uuid import UUID
 import httpx
 from pydantic import TypeAdapter, ValidationError
 
+from .dispatch import DispatchFacts
 from .models import Catalog, DemoError, Draft, Product, Receipt
 
 
@@ -40,6 +41,10 @@ class OneC:
     async def stock(self, sku: str) -> Product:
         response = await self.request("GET", f"stock/{sku}")
         return decode(response, TypeAdapter(Product))
+
+    async def dispatch(self, order_number: str, warehouse: str) -> DispatchFacts:
+        response = await self.request("GET", f"dispatch/{order_number}/{warehouse}")
+        return decode(response, TypeAdapter(DispatchFacts))
 
     async def create(self, key: UUID, draft: Draft) -> Receipt:
         payload = draft.model_dump(mode="json")

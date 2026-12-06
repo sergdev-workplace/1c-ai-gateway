@@ -45,7 +45,7 @@ def test_ollama_output_is_checked_against_catalog(monkeypatch):
     def fake_client(**kwargs):
         return original_client(transport=httpx.MockTransport(respond), **kwargs)
 
-    monkeypatch.setattr("onec_demo.intake.httpx.AsyncClient", fake_client)
+    monkeypatch.setattr("onec_demo.ollama.httpx.AsyncClient", fake_client)
     result = asyncio.run(
         preview(Intake(customer_code="DEMO-3", text="1 LED-9; 2 переходника"), CATALOG)
     )

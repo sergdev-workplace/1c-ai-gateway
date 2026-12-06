@@ -1,0 +1,36 @@
+{
+  "order_number": "42",
+  "order_link": "e1cib/data/Документ.ЗаказКлиента?ref=a02f687a649bc0ed11f1f151c9a37701",
+  "warehouse_code": "MAIN",
+  "warehouse_name": "Основной склад",
+  "status": "partial",
+  "allowed_actions": [
+    "ship_partial",
+    "wait_confirmed_supply"
+  ],
+  "items": [
+    {
+      "sku": "BRK-16",
+      "name": "Автоматический выключатель C16",
+      "ordered": 10,
+      "shipped": 0,
+      "remaining": 10,
+      "on_hand": 12,
+      "reserved_for_order": 2,
+      "reserved_for_others": 5,
+      "reserved_at_other_warehouses": 0,
+      "available": 7,
+      "shortage": 3,
+      "incoming": [
+        {
+          "number": "18",
+          "link": "e1cib/data/Документ.ПлановаяПоставка?ref=a02f687a649bc0ed11f1f151c9a3770b",
+          "quantity": 5,
+          "date": "2026-12-07",
+          "confirmed": true
+        }
+      ],
+      "confirmed_incoming": 5
+    }
+  ]
+}

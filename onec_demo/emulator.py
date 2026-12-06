@@ -25,6 +25,11 @@ def catalog() -> Catalog:
     return CATALOG
 
 
+@app.get("/v1/dispatch/{order_number}/{warehouse}", include_in_schema=False)
+def dispatch_requires_onec(order_number: Code, warehouse: Code) -> None:
+    raise DemoError(422, "dispatch_requires_onec", "Для диспетчера подключите учебную базу 1С.")
+
+
 @app.get(
     "/v1/stock/{sku}",
     responses={code: {"model": ErrorEnvelope} for code in (404, 409, 422)},

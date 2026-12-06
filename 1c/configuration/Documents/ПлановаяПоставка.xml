@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" version="2.4" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:app="http://v8.1c.ru/8.2/managed-application/core">
+	<Document uuid="6e87df2a-6e6c-590f-ba16-c04da8c2b914">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПлановаяПоставка" category="Object">
+				<xr:TypeId>aa26ea19-8c0e-5028-9221-9307c0422ae0</xr:TypeId>
+				<xr:ValueId>c716515d-0f25-506a-9895-8e2d91f3e358</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПлановаяПоставка" category="Ref">
+				<xr:TypeId>75db03a7-5556-5d16-a78d-63218bb9acaf</xr:TypeId>
+				<xr:ValueId>f9215c16-8fda-59d6-a61d-3835f0944b40</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПлановаяПоставка" category="Selection">
+				<xr:TypeId>30db5b43-1af4-5e1a-8d70-a09f40ac890d</xr:TypeId>
+				<xr:ValueId>f723db83-7b3f-5c1f-9389-fc7130320fc2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПлановаяПоставка" category="List">
+				<xr:TypeId>cc088048-9c78-56b8-8780-8b55ed45102b</xr:TypeId>
+				<xr:ValueId>a98430a9-a1b1-55c6-83dc-74d3f3c24c91</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПлановаяПоставка" category="Manager">
+				<xr:TypeId>306f8fb9-7d20-5ffa-b592-d2bafc09ea91</xr:TypeId>
+				<xr:ValueId>8ef7cb4d-7451-5500-848f-20400eb916a8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ПлановаяПоставка</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Плановая поставка</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment />
+			<UseStandardCommands>true</UseStandardCommands>
+			<Numerator />
+			<NumberType>String</NumberType>
+			<NumberLength>20</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+			<CheckUnique>true</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<Characteristics />
+			<BasedOn />
+			<InputByString />
+			<CreateOnInput>Use</CreateOnInput>
+			<SearchStringModeOnInputByString>Begin</SearchStringModeOnInputByString>
+			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>
+			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
+			<DefaultObjectForm />
+			<DefaultListForm />
+			<DefaultChoiceForm />
+			<AuxiliaryObjectForm />
+			<AuxiliaryListForm />
+			<AuxiliaryChoiceForm />
+			<Posting>Deny</Posting>
+			<RealTimePosting>Deny</RealTimePosting>
+			<RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+			<RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
+			<SequenceFilling>AutoFill</SequenceFilling>
+			<RegisterRecords />
+			<PostInPrivilegedMode>true</PostInPrivilegedMode>
+			<UnpostInPrivilegedMode>true</UnpostInPrivilegedMode>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<DataLockFields />
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>Use</FullTextSearch>
+			<ObjectPresentation />
+			<ExtendedObjectPresentation />
+			<ListPresentation />
+			<ExtendedListPresentation />
+			<Explanation />
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="6329a6da-afb6-5cee-b0bb-92f82d270df5">
+				<Properties>
+					<Name>Склад</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6dac4a39-a2cb-579d-96a3-4b2afcad796c">
+				<Properties>
+					<Name>Подтверждена</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="1096b729-d23f-5bb3-b25c-b3c79bf27dee">
+				<Properties>
+					<Name>ОжидаемаяДата</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="ed5046cc-3469-52de-81d8-6aef3fdab3d2">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПлановаяПоставка.Товары" category="TabularSection">
+						<xr:TypeId>9aed16ec-e005-5b0b-ba72-2f3dfdbf9841</xr:TypeId>
+						<xr:ValueId>65f7e9a6-4097-5338-a813-b423e211b352</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПлановаяПоставка.Товары" category="TabularSectionRow">
+						<xr:TypeId>0b4a8554-2892-51bd-80e6-d788f1a260ce</xr:TypeId>
+						<xr:ValueId>c08e0208-8b21-5094-aaf0-03affb04b092</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Товары</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment />
+					<ToolTip />
+					<FillChecking>DontCheck</FillChecking>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="e7e4d55a-1f22-599b-a7f5-fa0406d88555">
+						<Properties>
+							<Name>Номенклатура</Name>
+							<Synonym />
+							<Comment />
+							<Type>
+								<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="8e103d98-2373-57ad-b522-c134e5376110">
+						<Properties>
+							<Name>Количество</Name>
+							<Synonym />
+							<Comment />
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>8</v8:Digits>
+									<v8:FractionDigits>0</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

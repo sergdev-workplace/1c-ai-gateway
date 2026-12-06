@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.4" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:app="http://v8.1c.ru/8.2/managed-application/core">
+	<Document uuid="60167e0d-e3f0-53fc-ad4b-606c15a473a9">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.РезервированиеТоваров" category="Object">
+				<xr:TypeId>e706f22f-37c7-5108-9ede-c1fad1c9c82e</xr:TypeId>
+				<xr:ValueId>5214afec-6389-5f54-bfe4-ef709cc97351</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.РезервированиеТоваров" category="Ref">
+				<xr:TypeId>76b4e9be-3836-5659-bbcd-38a77cce6d92</xr:TypeId>
+				<xr:ValueId>e71275e4-ec9a-5be4-9689-722446119b8b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.РезервированиеТоваров" category="Selection">
+				<xr:TypeId>67930a81-fff3-5cb3-ae13-4e5dfe9ed2a2</xr:TypeId>
+				<xr:ValueId>f82d3c85-c09b-548a-9c5d-c3ff75787ab4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.РезервированиеТоваров" category="List">
+				<xr:TypeId>e534592d-e4b0-59e2-82df-3ba81fc14dde</xr:TypeId>
+				<xr:ValueId>90b644b3-e7b8-54dc-ae61-9c265836a3a0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.РезервированиеТоваров" category="Manager">
+				<xr:TypeId>b48d3132-ac28-5a9c-9b13-d580a9931a1b</xr:TypeId>
+				<xr:ValueId>f8eeacdb-a440-559a-aace-04b4da934849</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>РезервированиеТоваров</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Резервирование товаров</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment />
+			<UseStandardCommands>true</UseStandardCommands>
+			<Numerator />
+			<NumberType>String</NumberType>
+			<NumberLength>20</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+			<CheckUnique>true</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<Characteristics />
+			<BasedOn />
+			<InputByString />
+			<CreateOnInput>Use</CreateOnInput>
+			<SearchStringModeOnInputByString>Begin</SearchStringModeOnInputByString>
+			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>
+			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
+			<DefaultObjectForm />
+			<DefaultListForm />
+			<DefaultChoiceForm />
+			<AuxiliaryObjectForm />
+			<AuxiliaryListForm />
+			<AuxiliaryChoiceForm />
+			<Posting>Allow</Posting>
+			<RealTimePosting>Deny</RealTimePosting>
+			<RegisterRecordsDeletion>AutoDeleteOff</RegisterRecordsDeletion>
+			<RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
+			<SequenceFilling>AutoFill</SequenceFilling>
+			<RegisterRecords>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОбеспечениеЗаказов</xr:Item>
+			</RegisterRecords>
+			<PostInPrivilegedMode>false</PostInPrivilegedMode>
+			<UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<DataLockFields />
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>Use</FullTextSearch>
+			<ObjectPresentation />
+			<ExtendedObjectPresentation />
+			<ListPresentation />
+			<ExtendedListPresentation />
+			<Explanation />
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="111f16a2-1b69-5cb4-85c3-60edd2e0bfe1">
+				<Properties>
+					<Name>Склад</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f77cecb9-1692-5f02-ad6b-8e9fd059ca3a">
+				<Properties>
+					<Name>Заказ</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="a49db3ff-ac66-577d-b852-62b2ce150a8d">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.РезервированиеТоваров.Товары" category="TabularSection">
+						<xr:TypeId>fe893fe2-f96a-58e9-925d-beb08f303f3e</xr:TypeId>
+						<xr:ValueId>2278c788-2611-5db5-b7f4-dae1b30a253a</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.РезервированиеТоваров.Товары" category="TabularSectionRow">
+						<xr:TypeId>86b6eb95-2c8f-5b32-b344-145073383313</xr:TypeId>
+						<xr:ValueId>03b0a6c2-aecf-5112-a6f1-1ec47a5d4d48</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Товары</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment />
+					<ToolTip />
+					<FillChecking>DontCheck</FillChecking>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="eeb76191-c416-5e5a-a3dc-5324aa08194c">
+						<Properties>
+							<Name>Номенклатура</Name>
+							<Synonym />
+							<Comment />
+							<Type>
+								<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="0c8df059-8db1-505c-9745-aefe395bbdcc">
+						<Properties>
+							<Name>Количество</Name>
+							<Synonym />
+							<Comment />
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>8</v8:Digits>
+									<v8:FractionDigits>0</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

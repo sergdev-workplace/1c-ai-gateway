@@ -43,11 +43,23 @@ jobs:
         if: runner.os == 'Linux' && inputs.verify_ollama
         env:
           EXTRACTOR: ollama
+          DISPATCH_EXPLAINER: ollama
         run: |
           trap 'docker compose --profile llm logs; docker compose --profile llm down -v' EXIT
           docker compose --profile llm up --build --wait --wait-timeout 75
           docker compose exec -T ollama ollama pull qwen2.5:3b
           uv run --locked python -m examples.ollama_smoke
+          docker compose exec -T gateway .venv/bin/python -c '
+          import asyncio
+          import sys
+          from onec_demo.dispatch import DispatchFacts, explain
+          facts = DispatchFacts.model_validate_json(sys.stdin.read())
+          report = asyncio.run(explain(facts, "Можно сразу согласовать частичную отгрузку?"))
+          assert report.source == "ollama", report
+          assert report.next_action in facts.allowed_actions
+          assert report.facts == facts
+          print("Ollama dispatch selected:", report.next_action)
+          ' < examples/dispatch_snapshot.json
 
   bsl:
     runs-on: ubuntu-latest

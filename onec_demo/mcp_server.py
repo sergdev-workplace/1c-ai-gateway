@@ -6,6 +6,7 @@ from mcp.server import MCPServer
 from mcp.types import ToolAnnotations
 
 from .connection import connect
+from .dispatch import DispatchQuestion, DispatchReport, explain
 from .intake import preview
 from .models import Catalog, Code, Draft, Intake, Preview, Product, Receipt
 
@@ -39,6 +40,16 @@ async def preview_request(request: Intake) -> Preview:
     """Prepare a draft from a text request and identify lines needing review."""
     async with connect() as onec:
         return await preview(request, await onec.catalog())
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False))
+async def explain_dispatch(
+    order_number: Code, warehouse: Code, request: DispatchQuestion
+) -> DispatchReport:
+    """Explain 1C shipment readiness using the current stock, allocations and supplier plans."""
+    async with connect() as onec:
+        facts = await onec.dispatch(order_number, warehouse)
+    return await explain(facts, request.question)
 
 
 if os.getenv("MCP_ENABLE_DRAFTS") == "1":

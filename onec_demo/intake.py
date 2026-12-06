@@ -4,10 +4,8 @@ import re
 import unicodedata
 from collections import Counter
 
-import httpx
-from pydantic import ValidationError
-
 from .models import Catalog, DemoError, Draft, Extraction, Intake, Line, Preview
+from .ollama import structured_completion
 
 LEADING = re.compile(
     r"(?:(?:пожалуйста\s+)?(?:добавьте|нужно|нужны|закажите|отгрузите)\s+)?"
@@ -66,29 +64,7 @@ async def ollama(text: str, catalog: Catalog) -> Extraction:
             for product in catalog.products
         ],
     }
-    try:
-        async with httpx.AsyncClient(
-            base_url=os.getenv("OLLAMA_URL", "http://127.0.0.1:11434"),
-            timeout=90.0,
-            trust_env=False,
-        ) as http:
-            response = await http.post(
-                "/api/chat",
-                json={
-                    "model": os.getenv("OLLAMA_MODEL", "qwen2.5:3b"),
-                    "stream": False,
-                    "format": Extraction.model_json_schema(),
-                    "options": {"temperature": 0},
-                    "messages": [
-                        {"role": "system", "content": SYSTEM},
-                        {"role": "user", "content": json.dumps(prompt, ensure_ascii=False)},
-                    ],
-                },
-            )
-            response.raise_for_status()
-            return Extraction.model_validate_json(response.json()["message"]["content"])
-    except (httpx.HTTPError, ValidationError, KeyError, TypeError, ValueError) as exc:
-        raise DemoError(502, "llm_error", "Ollama не вернула результат по заданной схеме.") from exc
+    return await structured_completion(SYSTEM, json.dumps(prompt, ensure_ascii=False), Extraction)
 
 
 async def preview(request: Intake, catalog: Catalog) -> Preview:

@@ -20,6 +20,7 @@ services:
     environment:
       ONEC_BASE_URL: http://emulator:8001/v1
       EXTRACTOR: ${EXTRACTOR:-rules}
+      DISPATCH_EXPLAINER: ${DISPATCH_EXPLAINER:-rules}
       OLLAMA_URL: http://ollama:11434
       OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}
     ports:

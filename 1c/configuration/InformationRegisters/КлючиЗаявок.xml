@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" version="2.10" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:app="http://v8.1c.ru/8.2/managed-application/core">
+	<InformationRegister uuid="69f3c8cd-f440-52ff-8408-351f9165a7c0">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.КлючиЗаявок" category="Record">
+				<xr:TypeId>a57b5724-df34-51ca-8552-cf578c60b3b9</xr:TypeId>
+				<xr:ValueId>709bd908-d4f4-59c0-a6e9-b9a9a8560c0c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.КлючиЗаявок" category="Manager">
+				<xr:TypeId>d43f28e7-aeb9-5b7d-ac0c-e149b9ef95f0</xr:TypeId>
+				<xr:ValueId>ca4f4b7f-8813-5009-a1a7-17db707c14aa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.КлючиЗаявок" category="Selection">
+				<xr:TypeId>fd8cb6a6-c469-5d0b-8783-cf1ba523cff1</xr:TypeId>
+				<xr:ValueId>ca095a5c-2a5e-5a0e-8108-86b0ead5e3a0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.КлючиЗаявок" category="List">
+				<xr:TypeId>ab268a35-24e8-5677-ba96-20945f9708ea</xr:TypeId>
+				<xr:ValueId>468762f5-d4b3-5bef-930a-c28375dcc116</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.КлючиЗаявок" category="RecordSet">
+				<xr:TypeId>d9f93412-6b62-5754-8368-93e7c1be2aab</xr:TypeId>
+				<xr:ValueId>6b4d6f2b-6b27-5fd0-bbce-e0a0cca59a5f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.КлючиЗаявок" category="RecordKey">
+				<xr:TypeId>956dcfa4-43bd-5402-ae02-2b3bd278b21a</xr:TypeId>
+				<xr:ValueId>5d204703-6e7f-537c-b313-812f513057df</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.КлючиЗаявок" category="RecordManager">
+				<xr:TypeId>9fdf4274-7121-5525-a17c-782b3d6e761f</xr:TypeId>
+				<xr:ValueId>b4b0d209-1182-59f5-b8f9-068cd09ed348</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>КлючиЗаявок</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ключи заявок</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment />
+			<UseStandardCommands>true</UseStandardCommands>
+			<EditType>InDialog</EditType>
+			<DefaultRecordForm />
+			<DefaultListForm />
+			<AuxiliaryRecordForm />
+			<AuxiliaryListForm />
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>false</MainFilterOnPeriod>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>DontUse</FullTextSearch>
+			<EnableTotalsSliceFirst>false</EnableTotalsSliceFirst>
+			<EnableTotalsSliceLast>false</EnableTotalsSliceLast>
+			<RecordPresentation />
+			<ExtendedRecordPresentation />
+			<ListPresentation />
+			<ExtendedListPresentation />
+			<Explanation />
+			<DataHistory>DontUse</DataHistory>
+			<UpdateDataHistoryImmediatelyAfterWrite>false</UpdateDataHistoryImmediatelyAfterWrite>
+			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="3b72c0d1-cb5b-5948-ad7e-324d347a9191">
+				<Properties>
+					<Name>Ключ</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<DenyIncompleteValues>true</DenyIncompleteValues>
+				</Properties>
+			</Dimension>
+			<Resource uuid="2d16f3c6-1d9f-5d6c-a33e-07c0234219e9">
+				<Properties>
+					<Name>Состав</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="70ede936-1e9b-5986-b87b-067abc2d0854">
+				<Properties>
+					<Name>НомерЗаказа</Name>
+					<Synonym />
+					<Comment />
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>
